@@ -40,8 +40,7 @@
 
 ### 🤝 Let’s Connect  
 📧 **megha2707patel@gmail.com**  
-🌐 [Portfolio](https://megha-patel-portfolio.vercel.app)  
-💼 [LinkedIn](https://www.linkedin.com/in/meghapatel27/)  
+
 
 ---
 
